@@ -22,7 +22,8 @@ const Player = ({ player, setCoin, coin, selectedPlayers, setSelectedPlayers }) 
             <figure>
                 <img
                     src={player.img}
-                    alt="Shoes" />
+                    alt={player.playerName}
+                    className='h-100' />
             </figure>
             <div className="card-body">
                 <h2 className="card-title">
