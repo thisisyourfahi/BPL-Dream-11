@@ -1,0 +1,57 @@
+[
+  {
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 9.5,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 120,
+    "selected": false,
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDN_x3qsMAqlbRhBpGwv44hqQphdGCvCQkGD4hTuAww4EhMOVJyT2l55-hj2WMNBfit5ExLhwCdozA9eD-Ae2yCsqtFAoTvzu23yt80uCWrQ&s=10"
+  },
+  {
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 9.2,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 110,
+    "selected": false,
+    "img": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRlgOOcgEEvEu9wEB2Suos39q_oQ3hllEjyA0nuhl9vE_Hag_kkHJGVgMvCvTaU3kYCjYV1mX4SFd_LzXCgD-QxpoVWeYnfekf-SYrSglaW0oAzQhNAC5oaOAZYRMaaB6VJ3R8r4m7t4NI&s=19"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All-Rounder",
+    "rating": 9.0,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 100,
+    "selected": false,
+    "img": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcT00paVgX25gT0j0b5Gx717Rn22seSokrxgPl9_byF0ftJT09oXJxJ-YuBZ-LU2ZOBaRqRn6QNZFvgJp9c6BXBcB5eeu1WUn6dQuoyIMUrCciJKKYN8HONREIqVY6vgjzqv3Xc_lTPMtr2W&s=19"
+  },
+  {
+    "playerName": "Mitchell Starc",
+    "playerCountry": "Australia",
+    "playerType": "Bowler",
+    "rating": 8.8,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "price": 95,
+    "selected": false,
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH_ZtFEQXzM7HOwmkWlCKuwC8s4LN0QtXUX8ioYDeYyKL-cU0DdiGf4j3Z-cJZKGwSrj2yxJHzGAqaFeeQFRthagqoZdVvNMOp5uLn3ZE-&s=10"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-Rounder",
+    "rating": 9.1,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm orthodox",
+    "price": 105,
+    "selected": false,
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFk-G57TkfCDMQTC0iXN4194Yn797W4egdxfW2KZHSMLAojCQ9ZiIcitpYAF1uf_-uaY_AMzOdIfLYJMd5pMF47eNYoc3IrzBSQhmEZzSj&s=10"
+  }
+]

@@ -1,16 +1,17 @@
 import { CirclePoundSterling } from 'lucide-react';
 import React from 'react';
 
-const Navbar = () => {
+const Navbar = ({ coin }) => {
     return (
-        <div class="navbar bg-base-100 shadow-sm">
-            <div class="flex-1">
-                <a class="btn btn-ghost text-xl">BPL Dream 11</a>
+        <div className="navbar bg-base-100 shadow-sm">
+            <div className="flex-1">
+                <a className="btn btn-ghost text-xl">BPL Dream 11</a>
             </div>
-            <div class="flex-none btn">
-                <div className='flex items-center gap-2'>
+            <div className="flex-none btn">
+                <div className='flex items-center gap-1'>
                     <p className='font-bold'>Coins</p>
                     <CirclePoundSterling></CirclePoundSterling>
+                    <p className='font-bold'>{coin}</p>
                 </div>
             </div>
         </div>
