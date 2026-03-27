@@ -16,7 +16,7 @@ function App() {
     <div className='container mx-auto'>
       <Navbar coin={coin}></Navbar>
       <Banner></Banner>
-      <Suspense fallback={<span className="loading loading-bars loading-xl"></span>}>
+      <Suspense fallback={<div className='flex justify-center m-40'><span className="loading loading-bars loading-xl w-20"></span></div>}>
         <Players playersPromise={playersPromise} setCoin={setCoin} coin={coin}></Players>
       </Suspense>
     </div>
